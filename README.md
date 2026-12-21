@@ -3,7 +3,7 @@
 > 这是一个学生的作品，用于实现一些突发奇想的功能
 > —— 摘自 `Auxiliary-assistants` 的 README
 
-## V1.0 · 重新整合！
+## V0.1.0 · 重新整合！
 
 老项目 `Auxiliary-assistants` 曾因为技术问题被拆成 `QQ-Bombing-tool`、`Confidential-documents-tool` 各自更新；现在借助 ai 神力重新整合，把 `Auxiliary-assistants` 请回来，升级成了 promax 重制版。
 
@@ -23,7 +23,7 @@
 
 ### 下载现成程序
 
-1. 到本仓库的 [Releases](../../releases/latest) 页面下载最新版的 `奇想箱V1.0-win64.zip`
+1. 到本仓库的 [Releases](../../releases/latest) 页面下载最新版的 `奇想箱V0.1.0-win64.zip`
 2. 解压后双击 `奇想箱.exe` 即可（Windows 10/11 x64，单文件、免安装）
 
 ### 从源码编译
