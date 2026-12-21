@@ -91,3 +91,7 @@
 ## 地址码数据
 
 地址码对照表来自 [yescallop/areacodes](https://github.com/yescallop/areacodes)（CC0 1.0，master@325ae56，取得于 2026-12-21，覆盖 1981–2025 年县级以上历史区划；数据不是官方实时接口，仅供参照）。原本 6,824 条记录、6,451 个代码，精简后内嵌在 `src/tools/行政区划数据.cpp` 里，跟着 exe 走，仍然是单文件、离线可用。
+
+## 开源协议
+
+采用开源协议：MIT（详见 [LICENSE](LICENSE)）。
