@@ -1,0 +1,25 @@
+# Visual Studio 生成物
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.log
+*.lastbuildstate
+*.iobj
+*.ipdb
+*.recipe
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+# MSBuild 的中间目录（和工程同名的子文件夹）
+/奇想箱/
