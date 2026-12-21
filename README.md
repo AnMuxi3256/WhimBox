@@ -23,7 +23,7 @@
 
 ### 下载现成程序
 
-1. 到本仓库的 [Releases](../../releases/latest) 页面下载最新版的 `奇想箱V0.1.0-win64.zip`
+1. 到本仓库的 [Releases](../../releases/latest) 页面下载最新预览版的 `V0.1.0-win64.zip`
 2. 解压后双击 `奇想箱.exe` 即可（Windows 10/11 x64，单文件、免安装）
 
 ### 从源码编译
